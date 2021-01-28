@@ -2,7 +2,8 @@
 
 ## <i class="fas fa-map-marked-alt fa-fw" style="color:rgb(107,79,187); font-size:.85em" aria-hidden="true"></i>Quick Links
 
-- [Sisense (Periscope)](/aaa)
+- [aaa (Periscope)](./aaa)
+- [Sisense (Periscope)](aaa)
 - [dbt Guide](/handbook/aaa/bbb)
 - [Enterprise Data Warehouse](/handbook/business-ops/data-team/platform/edw)
 - [Data Infrastructure](/handbook/business-ops/data-team/platform/infrastructure)
