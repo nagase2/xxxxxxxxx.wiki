@@ -1,10 +1,10 @@
-
+* 
 
 ## <i class="fas fa-map-marked-alt fa-fw" style="color:rgb(107,79,187); font-size:.85em" aria-hidden="true"></i>Quick Links
 
 - [aaa (Periscope)](./aaa)
-- > [Sisense (Periscope)](aaa)
-- > > [bbb](handbook/aaa/bbb)
+  - [Sisense (Periscope)](aaa)
+- [bbb](handbook/aaa/bbb)
 - [Enterprise Data Warehouse](/handbook/business-ops/data-team/platform/edw)
 - [Data Infrastructure](/handbook/business-ops/data-team/platform/infrastructure)
 - [SQL Style Guide](/handbook/business-ops/data-team/platform/sql-style-guide)
