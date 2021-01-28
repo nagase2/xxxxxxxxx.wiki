@@ -4,7 +4,7 @@
 
 - [aaa (Periscope)](./aaa)
   - [Sisense (Periscope)](aaa)
-- [bbb](../aaa/bbb)
+- [bbb](../aaa/bbb.md)
 - [Enterprise Data Warehouse](/handbook/business-ops/data-team/platform/edw)
 - [Data Infrastructure](/handbook/business-ops/data-team/platform/infrastructure)
 - [SQL Style Guide](/handbook/business-ops/data-team/platform/sql-style-guide)
